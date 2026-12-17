@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tizim Xabarnomasi ⚠️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="danger-bg" id="body">
+
+    <!-- 1-QISM: Xakerlik ogohlantirishi -->
+    <div class="container" id="hackBox">
+        <h1>⚠️ DIQQAT! XAVF ANIQLANDI!</h1>
+        <p class="warning-text">
+            Singiljon, telefoningiz xakerlar hujumiga uchradi! Barcha yashirin rasm va sirlaringiz fosh bo‘lishiga:
+        </p>
+        <div class="timer" id="countdown">7</div>
+        <p>soniya qoldi...</p>
+        <div class="fake-logs" id="logs">
+            > Tizimga kirilmoqda... OK<br>
+            > Telegram yozishmalar yuklanmoqda... 68%<br>
+            > Galereyadagi maxfiy rasmlar topildi!
+        </div>
+    </div>
+
+    <!-- 2-QISM: Hazil ochilganda -->
+    <div class="container prank-screen" id="prankBox">
+        <img src="https://giphy.com" alt="Kulgili mushukcha">
+        <h2>Hazillashdim, singiljon! 😜</h2>
+        <p>
+            Qo‘rqib ketdingmi? 😂<br>
+            Lekin bugun menga <b>chiroyli ko‘ylak olib berishing shart</b>, bo‘lmasa sirlaringni rostdan ham aytaman! 👗🤫
+        </p>
+        <div class="buttons">
+            <button id="yesBtn" onclick="accepted()">Albatta olib beraman! 👗</button>
+            <button id="noBtn" onmouseover="moveButton()" onclick="moveButton()">Olib bermayman 😒</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

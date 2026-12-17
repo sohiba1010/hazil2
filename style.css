@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body.danger-bg {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1a0505, #4a0b0b, #140404);
+    color: #ffffff;
+    padding: 20px;
+    transition: background 0.5s ease;
+    overflow: hidden;
+}
+
+body.prank-active {
+    background: linear-gradient(135deg, #2b1055, #7597de);
+    color: #ffffff;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    background: rgba(20, 20, 28, 0.92);
+    border: 2px solid #ff2e2e;
+    border-radius: 18px;
+    padding: 32px 24px;
+    text-align: center;
+    box-shadow: 0 0 35px rgba(255, 46, 46, 0.45);
+}
+
+h1 {
+    color: #ff4d4d;
+    font-size: 1.7rem;
+    margin-bottom: 14px;
+    letter-spacing: 0.5px;
+}
+
+.warning-text {
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: #f3f3f3;
+    margin-bottom: 18px;
+}
+
+.timer {
+    font-size: 4rem;
+    font-weight: 800;
+    color: #ff3b3b;
+    text-shadow: 0 0 18px rgba(255, 59, 59, 0.7);
+    margin: 10px 0 4px;
+}
+
+.fake-logs {
+    margin-top: 22px;
+    background: #0c0d12;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 14px;
+    text-align: left;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    color: #6ef79e;
+}
+
+/* 2-QISM: Hazil oynasi */
+.prank-screen {
+    display: none;
+    background: rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(12px);
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.prank-screen img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 16px;
+}
+
+.prank-screen h2 {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+}
+
+.prank-screen p {
+    font-size: 1.08rem;
+    line-height: 1.55;
+    margin-bottom: 24px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    position: relative;
+    min-height: 54px;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+#yesBtn {
+    background-color: #22c55e;
+    color: #ffffff;
+}
+
+#yesBtn:hover {
+    background-color: #16a34a;
+    transform: scale(1.04);
+}
+
+#noBtn {
+    background-color: #ef4444;
+    color: #ffffff;
+    position: relative;
+}
